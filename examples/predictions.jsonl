@@ -1,0 +1,8 @@
+{"id":"math-1","run":1,"answer":"56"}
+{"id":"math-2","run":1,"answer":"1.414"}
+{"id":"text-1","run":1,"answer":"O"}
+{"id":"control-1","run":1,"answer":"ABSTAIN"}
+{"id":"math-1","run":2,"answer":"56"}
+{"id":"math-2","run":2,"answer":"ABSTAIN"}
+{"id":"text-1","run":2,"answer":"O"}
+{"id":"control-1","run":2,"answer":"ABSTAIN"}
