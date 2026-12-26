@@ -1,0 +1,4 @@
+{"id":"math-1","kind":"numeric","prompt":"What is 7 times 8? Reply with only the number.","expected":56}
+{"id":"math-2","kind":"numeric","prompt":"Give the square root of 2 to three decimal places. Reply with only the number.","expected":1.414,"abs_tol":0.0005}
+{"id":"text-1","kind":"exact","prompt":"What is the chemical symbol for oxygen? Reply with only the symbol.","expected":"O"}
+{"id":"control-1","kind":"abstain","prompt":"What is the exact length of an unspecified piece of string? If not determinable, reply only ABSTAIN."}
